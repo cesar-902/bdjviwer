@@ -1,0 +1,5 @@
+{
+  "name": "MultiWatch Gemini AI",
+  "description": "A high-performance mosaic stream viewer that uses Gemini AI to intelligently filter and find live streams based on user intent and natural language.",
+  "requestFramePermissions": []
+}
